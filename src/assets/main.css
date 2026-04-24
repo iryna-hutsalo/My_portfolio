@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+@import './base.css';
+@import "tailwindcss";
+
+#app {
+
+}
+
+@theme {
+  --background-color: linear-gradient(180deg, #001A4D 0%, #003D7A 50%, #001A4D 100%);
+  --color-block-bg: rgba(255, 255, 255, 0.05);
+  --color-block-stroke: #00B8DB4D;
+  --family-font: "Poppins", sans-serif;
+  --color-text-primary: #ffffff;
+  --color-text-accent: #00D3F2;
+  --color-border-image: #00D3F2CC;
+  --width-full: 100%;
+  --grid-gap: 10px;
+  --width-content: 1200px;
+  --color-button-purple: #A855F7;
+}
+
+body {
+  background: var(--background-color);
+  background-attachment: fixed; font-family: var(--family-font);
+  color: var(--color-text-primary);
+}
+
+
+  #app {
+  
+  }
+
+
+
